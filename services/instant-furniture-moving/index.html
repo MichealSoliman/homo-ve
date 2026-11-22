@@ -155,8 +155,7 @@
         }
 
         .lazy-section {
-            content-visibility: auto;
-            contain-intrinsic-size: 1000px;
+            /* Keep normal rendering to prevent invisible blank gaps */
         }
     </style>
 
@@ -1320,7 +1319,7 @@
                             </div>
 
                             <!-- Section 19: Extended FAQs (Lazy Loaded / Off-screen Optimized) -->
-                            <div id="faq-extended" class="section-target mb-5 lazy-section">
+                            <div id="faq-extended" class="section-target mb-5">
                                 <h2 class="fw-bold mb-4 border-bottom pb-3 text-dark"
                                     style="border-color: #e2e8f0 !important;">أسئلة شائعة إضافية
                                     حول النقل الفوري والمستعجل</h2>
@@ -1492,7 +1491,7 @@
     </section>
 
     <!-- ======= Related Services Section ======= -->
-    <section class="related-services-section lazy-section">
+    <section class="related-services-section">
         <div class="container py-5">
             <div class="text-center mb-5" data-aos="fade-up">
                 <h2 class="section-title"><a href="/services/"
@@ -1923,7 +1922,7 @@
       </div>
     </section>
 
-    <footer class="section-padding pb-0 lazy-section"
+    <footer class="section-padding pb-0"
         style="background-color: #050916; border-top: 1px solid rgba(148, 163, 184, 0.1);">
         <div class="container py-4">
             <div class="row gy-4">

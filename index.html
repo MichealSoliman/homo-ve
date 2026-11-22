@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 
 <head>
@@ -286,24 +286,11 @@
       border-top: 1px solid rgba(255, 255, 255, 0.1) !important;
     }
 
-    .lazy-section {
-      content-visibility: auto;
-      contain-intrinsic-size: 1000px;
-    }
-
-    /* Speed: content-visibility for below-fold sections */
-    #guarantees,
-    #services,
-    #why-us,
-    #process,
-    #coverage,
-    #stats,
-    #testimonials,
-    #faq,
-    #seo-content,
-    .footer-section {
-      content-visibility: auto;
-      contain-intrinsic-size: auto 600px;
+    /* Ensure smooth section visibility without content-visibility collision */
+    #seo-content {
+      display: block;
+      visibility: visible !important;
+      opacity: 1 !important;
     }
   </style>
 
@@ -1306,10 +1293,10 @@
     </section>
 
     <!-- ======= Contact & Footer (11) ======= -->
-    <section id="seo-content" class="section-padding bg-section lazy-section">
+    <section id="seo-content" class="section-padding bg-section">
       <div class="container">
         <div class="row">
-          <div class="col-lg-12" data-aos="fade-up">
+          <div class="col-lg-12">
 
             <!-- AI Summary Box for GEO AI Search -->
             <div class="ai-summary-box mb-5 p-4 rounded-4 shadow-sm" data-speakable="true">
