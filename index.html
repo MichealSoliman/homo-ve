@@ -286,11 +286,54 @@
       border-top: 1px solid rgba(255, 255, 255, 0.1) !important;
     }
 
-    /* Ensure smooth section visibility without content-visibility collision */
-    #seo-content {
-      display: block;
-      visibility: visible !important;
-      opacity: 1 !important;
+    /* Mobile Sticky Bar & Responsiveness */
+    @media (max-width: 991px) {
+      .mobile-sticky-bar {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 9999;
+        display: flex;
+        gap: 8px;
+        padding: 10px 14px;
+        background: rgba(5, 9, 22, 0.95);
+        backdrop-filter: blur(8px);
+        box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.3);
+        border-top: 1px solid rgba(255, 115, 0, 0.3);
+      }
+      .mobile-bar-btn {
+        flex: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 12px 14px;
+        border-radius: 50px;
+        font-weight: 700;
+        font-size: 0.95rem;
+        text-decoration: none;
+        transition: transform 0.2s ease;
+      }
+      .mobile-bar-btn:active {
+        transform: scale(0.98);
+      }
+      .mobile-bar-btn.call-btn {
+        background: #ff7300;
+        color: #ffffff !important;
+        box-shadow: 0 4px 12px rgba(255, 115, 0, 0.35);
+      }
+      .mobile-bar-btn.whatsapp-btn {
+        background: #25d366;
+        color: #ffffff !important;
+        box-shadow: 0 4px 12px rgba(37, 211, 102, 0.35);
+      }
+      .whatsapp-float, .call-float {
+        display: none !important;
+      }
+      body {
+        padding-bottom: 72px !important;
+      }
     }
   </style>
 
@@ -1045,21 +1088,41 @@
           </p>
         </div>
 
-        <div class="d-flex flex-wrap justify-content-center gap-3 mt-4" data-aos="fade-up" data-aos-delay="100">
-          <a href="/service-areas/moving-furniture-abhor-alshamaliyah/" class="p-2 px-4 rounded-pill text-white fw-bold shadow-sm text-decoration-none transition"
-            style="background-color: #ff7300; font-size: 0.95rem;"><i class="fa fa-location-dot ms-1"></i> نقل عفش أبحر الشمالية</a>
-          <a href="/service-areas/moving-furniture-hayu-alrawdah/" class="p-2 px-4 rounded-pill text-white fw-bold shadow-sm text-decoration-none transition"
-            style="background-color: #ff7300; font-size: 0.95rem;"><i class="fa fa-location-dot ms-1"></i> نقل عفش حي الروضة</a>
-          <a href="/service-areas/hayu-alshaati/" class="p-2 px-4 rounded-pill text-white fw-bold shadow-sm text-decoration-none transition"
-            style="background-color: #ff7300; font-size: 0.95rem;"><i class="fa fa-location-dot ms-1"></i> نقل عفش حي الشاطئ</a>
-          <a href="/service-areas/moving-furniture-hayu-alhamdaniyah/" class="p-2 px-4 rounded-pill text-white fw-bold shadow-sm text-decoration-none transition"
-            style="background-color: #ff7300; font-size: 0.95rem;"><i class="fa fa-location-dot ms-1"></i> نقل عفش حي الحمدانية</a>
-          <a href="/service-areas/" class="p-2 px-4 rounded-pill text-white fw-bold shadow-sm text-decoration-none"
-            style="background-color: #0f172a; font-size: 0.95rem;"><i class="fa fa-map ms-1"></i> حي الصفا والسلامة والفيحاء</a>
-          <a href="/service-areas/" class="p-2 px-4 rounded-pill text-white fw-bold shadow-sm text-decoration-none"
-            style="background-color: #0f172a; font-size: 0.95rem;"><i class="fa fa-map ms-1"></i> حي المحمدية والمرجان والحمراء</a>
-          <a href="/service-areas/" class="p-2 px-4 rounded-pill text-white fw-bold shadow-sm text-decoration-none"
-            style="background-color: #050916; font-size: 0.95rem; border: 1px solid rgba(255,255,255,0.2);"><i class="fa fa-arrow-left ms-1"></i> تصفح خريطة كافة أحياء جدة (+50 حي)</a>
+        <!-- شبكة أحياء جدة الـ 13 مقسمة جغرافياً لتعزيز السيو المحلي -->
+        <div class="row g-3 justify-content-center mt-3" data-aos="fade-up" data-aos-delay="100">
+          <!-- شمال جدة وأبحر -->
+          <div class="col-12 text-center mt-2 mb-1">
+            <span class="badge px-3 py-2" style="background: rgba(255, 115, 0, 0.12); color: #ff7300; font-size: 0.9rem; border: 1px solid rgba(255, 115, 0, 0.3);">📍 شمال جدة وأبحر</span>
+          </div>
+          <div class="d-flex flex-wrap justify-content-center gap-2">
+            <a href="/service-areas/moving-furniture-abhor-alshamaliyah/" class="p-2 px-3 rounded-pill text-white fw-bold shadow-sm text-decoration-none transition" style="background-color: #ff7300; font-size: 0.9rem;"><i class="fa fa-location-dot ms-1"></i> نقل عفش أبحر الشمالية</a>
+            <a href="/service-areas/abhor-aljanubiyah/" class="p-2 px-3 rounded-pill text-white fw-bold shadow-sm text-decoration-none transition" style="background-color: #ff7300; font-size: 0.9rem;"><i class="fa fa-location-dot ms-1"></i> نقل عفش أبحر الجنوبية</a>
+            <a href="/service-areas/hayu-alshaati/" class="p-2 px-3 rounded-pill text-white fw-bold shadow-sm text-decoration-none transition" style="background-color: #ff7300; font-size: 0.9rem;"><i class="fa fa-location-dot ms-1"></i> نقل عفش حي الشاطئ</a>
+            <a href="/service-areas/hayu-almohammadiyah/" class="p-2 px-3 rounded-pill text-white fw-bold shadow-sm text-decoration-none transition" style="background-color: #ff7300; font-size: 0.9rem;"><i class="fa fa-location-dot ms-1"></i> نقل عفش حي المحمدية</a>
+            <a href="/service-areas/hayu-albasateen/" class="p-2 px-3 rounded-pill text-white fw-bold shadow-sm text-decoration-none transition" style="background-color: #ff7300; font-size: 0.9rem;"><i class="fa fa-location-dot ms-1"></i> نقل عفش حي البساتين</a>
+            <a href="/service-areas/hayu-alnaeem/" class="p-2 px-3 rounded-pill text-white fw-bold shadow-sm text-decoration-none transition" style="background-color: #ff7300; font-size: 0.9rem;"><i class="fa fa-location-dot ms-1"></i> نقل عفش حي النعيم</a>
+            <a href="/service-areas/moving-furniture-hayu-alhamdaniyah/" class="p-2 px-3 rounded-pill text-white fw-bold shadow-sm text-decoration-none transition" style="background-color: #ff7300; font-size: 0.9rem;"><i class="fa fa-location-dot ms-1"></i> نقل عفش حي الحمدانية</a>
+          </div>
+
+          <!-- وسط وشرق وغرب جدة -->
+          <div class="col-12 text-center mt-3 mb-1">
+            <span class="badge px-3 py-2" style="background: rgba(15, 23, 42, 0.08); color: #0f172a; font-size: 0.9rem; border: 1px solid #cbd5e1;">📍 وسط وشرق جدة</span>
+          </div>
+          <div class="d-flex flex-wrap justify-content-center gap-2">
+            <a href="/service-areas/hayu-alsafa/" class="p-2 px-3 rounded-pill text-white fw-bold shadow-sm text-decoration-none transition" style="background-color: #0f172a; font-size: 0.9rem;"><i class="fa fa-location-dot ms-1"></i> نقل عفش حي الصفا</a>
+            <a href="/service-areas/hayu-almarwah/" class="p-2 px-3 rounded-pill text-white fw-bold shadow-sm text-decoration-none transition" style="background-color: #0f172a; font-size: 0.9rem;"><i class="fa fa-location-dot ms-1"></i> نقل عفش حي المروة</a>
+            <a href="/service-areas/moving-furniture-hayu-alrawdah/" class="p-2 px-3 rounded-pill text-white fw-bold shadow-sm text-decoration-none transition" style="background-color: #0f172a; font-size: 0.9rem;"><i class="fa fa-location-dot ms-1"></i> نقل عفش حي الروضة</a>
+            <a href="/service-areas/hayu-alsalamah/" class="p-2 px-3 rounded-pill text-white fw-bold shadow-sm text-decoration-none transition" style="background-color: #0f172a; font-size: 0.9rem;"><i class="fa fa-location-dot ms-1"></i> نقل عفش حي السلامة</a>
+            <a href="/service-areas/hayu-alzahra/" class="p-2 px-3 rounded-pill text-white fw-bold shadow-sm text-decoration-none transition" style="background-color: #0f172a; font-size: 0.9rem;"><i class="fa fa-location-dot ms-1"></i> نقل عفش حي الزهراء</a>
+            <a href="/service-areas/hayu-alsamer/" class="p-2 px-3 rounded-pill text-white fw-bold shadow-sm text-decoration-none transition" style="background-color: #0f172a; font-size: 0.9rem;"><i class="fa fa-location-dot ms-1"></i> نقل عفش حي السامر</a>
+          </div>
+
+          <!-- رابط الدليل الشامل لكافة أحياء جدة -->
+          <div class="col-12 text-center mt-3">
+            <a href="/service-areas/" class="btn btn-outline-dark rounded-pill px-4 py-2 fw-bold d-inline-flex align-items-center gap-2 shadow-sm" style="font-size: 0.95rem; border: 2px solid #0f172a;">
+              <i class="fa fa-map-location-dot text-primary"></i> تصفح دليل ومناطق كافة أحياء جدة (+50 حي مغطى) <i class="fa fa-arrow-left"></i>
+            </a>
+          </div>
         </div>
       </div>
     </section>
@@ -1514,6 +1577,18 @@
       observer.observe(statsSection);
     }
   </script>
+
+  <!-- شريط الاتصال والواتساب السفلي الثابت للجوال (Mobile Sticky Action Bar) -->
+  <div class="mobile-sticky-bar d-lg-none" role="region" aria-label="أزرار التواصل السريع">
+    <a href="tel:0592425757" class="mobile-bar-btn call-btn">
+      <i class="fa-solid fa-phone"></i>
+      <span>اتصل الآن</span>
+    </a>
+    <a href="https://wa.me/966592425757" target="_blank" rel="noopener noreferrer" class="mobile-bar-btn whatsapp-btn">
+      <i class="fa-brands fa-whatsapp"></i>
+      <span>محادثة واتساب</span>
+    </a>
+  </div>
 
 </body>
 
