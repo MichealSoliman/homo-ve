@@ -330,4 +330,40 @@
     <ns0:changefreq>monthly</ns0:changefreq>
     <ns0:priority>0.75</ns0:priority>
   </ns0:url>
+  <ns0:url>
+    <ns0:loc>https://homo-ve.com/cities/</ns0:loc>
+    <ns0:lastmod>2026-12-09</ns0:lastmod>
+    <ns0:changefreq>monthly</ns0:changefreq>
+    <ns0:priority>0.85</ns0:priority>
+  </ns0:url>
+  <ns0:url>
+    <ns0:loc>https://homo-ve.com/cities/jeddah-to-riyadh/</ns0:loc>
+    <ns0:lastmod>2026-12-09</ns0:lastmod>
+    <ns0:changefreq>monthly</ns0:changefreq>
+    <ns0:priority>0.80</ns0:priority>
+  </ns0:url>
+  <ns0:url>
+    <ns0:loc>https://homo-ve.com/cities/jeddah-to-makkah/</ns0:loc>
+    <ns0:lastmod>2026-12-09</ns0:lastmod>
+    <ns0:changefreq>monthly</ns0:changefreq>
+    <ns0:priority>0.80</ns0:priority>
+  </ns0:url>
+  <ns0:url>
+    <ns0:loc>https://homo-ve.com/cities/jeddah-to-madinah/</ns0:loc>
+    <ns0:lastmod>2026-12-09</ns0:lastmod>
+    <ns0:changefreq>monthly</ns0:changefreq>
+    <ns0:priority>0.80</ns0:priority>
+  </ns0:url>
+  <ns0:url>
+    <ns0:loc>https://homo-ve.com/cities/jeddah-to-dammam/</ns0:loc>
+    <ns0:lastmod>2026-12-09</ns0:lastmod>
+    <ns0:changefreq>monthly</ns0:changefreq>
+    <ns0:priority>0.80</ns0:priority>
+  </ns0:url>
+  <ns0:url>
+    <ns0:loc>https://homo-ve.com/cities/jeddah-to-taif/</ns0:loc>
+    <ns0:lastmod>2026-12-09</ns0:lastmod>
+    <ns0:changefreq>monthly</ns0:changefreq>
+    <ns0:priority>0.80</ns0:priority>
+  </ns0:url>
 </ns0:urlset>
