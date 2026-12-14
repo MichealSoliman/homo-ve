@@ -87,7 +87,9 @@
             "url": "https://homo-ve.com/",
             "name": "شركة هوم موڤ لنقل العفش"
           },
-          "about": { "@id": "https://homo-ve.com/services/skilled-technical-labor/#service" },
+          "about": {
+            "@id": "https://homo-ve.com/services/skilled-technical-labor/#service"
+          },
           "speakable": {
             "@type": "SpeakableSpecification",
             "cssSelector": [
@@ -116,13 +118,6 @@
             "تغليف الأثاث المنزلي",
             "رفع العفش بالونش"
           ],
-          "aggregateRating": {
-            "@type": "AggregateRating",
-            "ratingValue": "4.9",
-            "reviewCount": "325",
-            "bestRating": "5",
-            "worstRating": "1"
-          },
           "address": {
             "@type": "PostalAddress",
             "addressLocality": "Jeddah",
@@ -136,7 +131,15 @@
           },
           "openingHoursSpecification": {
             "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
             "opens": "00:00",
             "closes": "23:59"
           },
@@ -145,19 +148,52 @@
             "telephone": "+966592425757",
             "contactType": "customer service",
             "areaServed": "Jeddah",
-            "availableLanguage": ["Arabic", "English"]
+            "availableLanguage": [
+              "Arabic",
+              "English"
+            ]
           },
           "areaServed": [
-            { "@type": "City", "name": "Jeddah" },
-            { "@type": "Place", "name": "حي الشاطئ" },
-            { "@type": "Place", "name": "حي الحمراء" },
-            { "@type": "Place", "name": "حي الروضة" },
-            { "@type": "Place", "name": "حي الصفا" },
-            { "@type": "Place", "name": "حي الفيحاء" },
-            { "@type": "Place", "name": "أبحر الشمالية" },
-            { "@type": "Place", "name": "حي السلامة" },
-            { "@type": "Place", "name": "حي النعيم" },
-            { "@type": "Place", "name": "حي المحمدية" }
+            {
+              "@type": "City",
+              "name": "Jeddah"
+            },
+            {
+              "@type": "Place",
+              "name": "حي الشاطئ"
+            },
+            {
+              "@type": "Place",
+              "name": "حي الحمراء"
+            },
+            {
+              "@type": "Place",
+              "name": "حي الروضة"
+            },
+            {
+              "@type": "Place",
+              "name": "حي الصفا"
+            },
+            {
+              "@type": "Place",
+              "name": "حي الفيحاء"
+            },
+            {
+              "@type": "Place",
+              "name": "أبحر الشمالية"
+            },
+            {
+              "@type": "Place",
+              "name": "حي السلامة"
+            },
+            {
+              "@type": "Place",
+              "name": "حي النعيم"
+            },
+            {
+              "@type": "Place",
+              "name": "حي المحمدية"
+            }
           ]
         },
         {
@@ -165,16 +201,39 @@
           "@id": "https://homo-ve.com/services/skilled-technical-labor/#service",
           "name": "عمال نقل عفش واثاث منزلي في جدة",
           "serviceType": "Skilled Technical Labor for Moving",
-          "provider": { "@id": "https://homo-ve.com/#moving-company" },
-          "areaServed": { "@type": "City", "name": "Jeddah" },
+          "provider": {
+            "@id": "https://homo-ve.com/#moving-company"
+          },
+          "areaServed": {
+            "@type": "City",
+            "name": "Jeddah"
+          },
           "description": "شركة هوم موڤ توفر أفضل عمال نقل عفش واثاث منزلي بجدة. فريق عمال مدربين على فك وتركيب وتغليف الأثاث ونقله بأمان تام.",
           "hasOfferCatalog": {
             "@type": "OfferCatalog",
             "name": "خدمات عمال نقل العفش المنزلي",
             "itemListElement": [
-              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "عمال نقل أثاث الشقق" } },
-              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "عمال نقل أثاث الفلل" } },
-              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "عمال نقل العفش مع الفك والتركيب" } }
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "عمال نقل أثاث الشقق"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "عمال نقل أثاث الفلل"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "عمال نقل العفش مع الفك والتركيب"
+                }
+              }
             ]
           }
         },
@@ -868,17 +927,17 @@
                                         <tr>
                                             <td class="p-3 fw-bold text-dark">شقة صغيرة (1-2 غرف)</td>
                                             <td class="p-3 text-center fw-bold text-primary">
-                                                يبدأ من 500 ريال</td>
+                                                يبدأ من 200 ريال، ويُحدد السعر النهائي بعد المعاينة حسب كمية العفش والمسافة.</td>
                                         </tr>
                                         <tr>
                                             <td class="p-3 fw-bold text-dark">شقة متوسطة (3-4 غرف)</td>
                                             <td class="p-3 text-center fw-bold text-primary">
-                                                يبدأ من 800 ريال</td>
+                                                حسب المعاينة</td>
                                         </tr>
                                         <tr>
                                             <td class="p-3 fw-bold text-dark">فيلا صغيرة (غرف نوم + مجالس)</td>
                                             <td class="p-3 text-center fw-bold text-primary">
-                                                يبدأ من 1500 ريال</td>
+                                                حسب المعاينة</td>
                                         </tr>
                                         <tr>
                                             <td class="p-3 fw-bold text-dark">فيلا كبيرة / قصور</td>
@@ -907,21 +966,21 @@
                                 <div class="d-flex flex-wrap justify-content-center gap-2 mt-4">
                                     <div class="p-2 px-4 rounded-pill text-white fw-bold shadow-sm"
                                         style="background-color: var(--accent, #ff7300); font-size: 0.95rem;"><a
-                                            href="/service-areas/al-yasmin/"
+                                            href="/service-areas/hayu-almarwah/"
                                             class="rounded-pill text-white fw-bold text-decoration-none">
-                                            عمال نقل عفش حي الياسمين بجدة
+                                            عمال نقل عفش حي المروة بجدة
                                         </a></div>
                                     <div class="p-2 px-4 rounded-pill text-white fw-bold shadow-sm"
                                         style="background-color: var(--accent, #ff7300); font-size: 0.95rem;"><a
-                                            href="/service-areas/al-malqa/"
+                                            href="/service-areas/hayu-alsafa/"
                                             class="rounded-pill text-white fw-bold text-decoration-none">
-                                            عمال نقل عفش حي الملقا بجدة
+                                            عمال نقل عفش حي الصفا بجدة
                                         </a></div>
                                     <div class="p-2 px-4 rounded-pill text-white fw-bold shadow-sm"
                                         style="background-color: var(--accent, #ff7300); font-size: 0.95rem;"><a
-                                            href="/service-areas/al-narjis/"
+                                            href="/service-areas/hayu-alsalamah/"
                                             class="rounded-pill text-white fw-bold text-decoration-none">
-                                            عمال نقل عفش حي النرجس بجدة
+                                            عمال نقل عفش حي السلامة بجدة
                                         </a></div>
                                     <div class="p-2 px-4 rounded-pill text-white fw-bold shadow-sm"
                                         style="background-color: var(--accent, #ff7300); font-size: 0.95rem;">حي الحمراء
@@ -1274,7 +1333,7 @@
                                             href="https://homo-ve.com/services/skilled-technical-labor/"
                                             class="text-primary fw-bold">مستودعات تخزين العفش</a>. يتراوح سعر نقل الشقة
                                         المتوسطة
-                                        بين 800 و 1500 ريال شاملاً العمال والفك والتركيب والتغليف.</p>
+                                        يبدأ من 200 ريال، ويُحدد السعر النهائي بعد المعاينة حسب كمية العفش والمسافة. شاملاً العمال والفك والتركيب والتغليف.</p>
                                     <ul class="text-secondary lh-lg mt-3 mb-0">
                                         <li><strong class="text-dark">حجم الأثاث:</strong> كلما زاد عدد القطع، زاد عدد
                                             العمال المطلوبين للتنفيذ.</li>
