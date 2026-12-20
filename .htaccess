@@ -23,6 +23,8 @@ RewriteRule ^(.+?)\.html$ /$1 [R=301,L]
 # 4. Redirect Old URLs → New Structure
 # =========================
 RewriteRule ^moving-home-furniture/?$ /services/moving-home-furniture/ [R=301,L]
+RewriteRule ^best-furniture-moving-company-jeddah/?$ / [R=301,L]
+RewriteRule ^furniture-moving-inside-jeddah/?$ / [R=301,L]
 RewriteRule ^furniture-disassembly-assembly/?$ /services/furniture-disassembly-assembly/ [R=301,L]
 RewriteRule ^skilled-technical-labor/?$ /services/skilled-technical-labor/ [R=301,L]
 RewriteRule ^office-furniture-moving/?$ /services/moving-office-furniture/ [R=301,L]
