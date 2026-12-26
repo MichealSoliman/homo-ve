@@ -1512,3 +1512,10 @@ footer.footer-section {
     padding-bottom: 72px !important;
   }
 }
+
+/* Pages with the sticky header do not need the fixed-navbar offset */
+body:has(> .main-header) { padding-top: 0; }
+.fw-black { font-weight: 800 !important; }
+.accordion-item .accordion-header { margin: 0; }
+.hero-section .btn-outline-light { color: #ffffff; border-color: rgba(255, 255, 255, 0.7); }
+.hero-section .btn-outline-light:hover { background-color: #ffffff; color: #0f172a; }

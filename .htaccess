@@ -14,6 +14,12 @@ RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
 RewriteRule ^ https://homo-ve.com%{REQUEST_URI} [R=301,L]
 
 # =========================
+# 5. حذف index.html
+# =========================
+RewriteCond %{THE_REQUEST} \s/+(.*/)?index\.html[\s?] [NC]
+RewriteRule ^(.*/)?index\.html$ /$1 [R=301,L]
+
+# =========================
 # 3. حذف .html من الروابط
 # =========================
 RewriteCond %{THE_REQUEST} \s/+(.+?)\.html[\s?] [NC]
@@ -28,6 +34,7 @@ RewriteRule ^furniture-moving-inside-jeddah/?$ / [R=301,L]
 RewriteRule ^furniture-disassembly-assembly/?$ /services/furniture-disassembly-assembly/ [R=301,L]
 RewriteRule ^skilled-technical-labor/?$ /services/skilled-technical-labor/ [R=301,L]
 RewriteRule ^office-furniture-moving/?$ /services/moving-office-furniture/ [R=301,L]
+RewriteRule ^services/specialized-office-moving-labor/?$ /services/moving-office-furniture/ [R=301,L]
 
 RewriteRule ^moving/?$ /service-areas/ [R=301,L]
 RewriteRule ^moving/al-narjis/?$ /service-areas/hayu-alsalamah/ [R=301,L]
@@ -36,11 +43,25 @@ RewriteRule ^service-areas/al-narjis/?$ /service-areas/hayu-alsalamah/ [R=301,L]
 RewriteRule ^service-areas/al-yasmin/?$ /service-areas/hayu-almarwah/ [R=301,L]
 RewriteRule ^service-areas/moving-furniture-al-rimal-district/?$ /service-areas/hayu-alzahra/ [R=301,L]
 
-# =========================
-# 5. حذف index.html
-# =========================
-RewriteCond %{THE_REQUEST} \s/+(.*/)?index\.html[\s?] [NC]
-RewriteRule ^(.*/)?index\.html$ /$1 [R=301,L]
+# روابط قديمة ما زالت تظهر في سيرش كونسول وكانت ترجع 404
+RewriteRule ^areas/salamah/?$ /service-areas/hayu-alsalamah/ [R=301,L]
+RewriteRule ^areas/faisaliyah/?$ /service-areas/central-west-jeddah/ [R=301,L]
+RewriteRule ^areas(/.*)?$ /service-areas/ [R=301,L]
+RewriteRule ^services/assembly/?$ /services/furniture-disassembly-assembly/ [R=301,L]
+RewriteRule ^service-areas/moving-furniture-(hittin|qurtubah)-district-riyadh/?$ /cities/jeddah-to-riyadh/ [R=301,L]
+RewriteRule ^blog/(moving-company-criteria|importance-of-hiring-the-best)/?$ /blog/how-to-choose-furniture-moving-company-jeddah/ [R=301,L]
+RewriteRule ^blog/moving-furniture-between-cities/?$ /blog/moving-furniture-between-cities-from-jeddah/ [R=301,L]
+RewriteRule ^blog/fast-furniture-moving-company/?$ /services/instant-furniture-moving/ [R=301,L]
+RewriteRule ^blog/furniture-storage-in-warehouses/?$ /furniture-storage-jeddah/ [R=301,L]
+RewriteRule ^blog/trained-skilled-labor-for-furniture-moving/?$ /services/skilled-technical-labor/ [R=301,L]
+RewriteRule ^blog/corporate-furniture-moving/?$ /services/moving-office-furniture/ [R=301,L]
+RewriteRule ^blog/bedroom-disassembly-and-installation/?$ /bedroom-moving-in-jeddah/ [R=301,L]
+RewriteRule ^blog/garden-furniture-moving/?$ /services/moving-home-furniture/ [R=301,L]
+RewriteRule ^blog/avoid-furniture-damage-moving/?$ /blog/steps-for-safe-furniture-moving-jeddah/ [R=301,L]
+RewriteRule ^blog/tools-for-disassembling-and-installing-built-in-appliances/?$ /services/furniture-disassembly-assembly/ [R=301,L]
+
+# ملفات التطوير غير متاحة للزوار
+RewriteRule ^(scratch|src|\.vscode|\.git)(/|$) - [F,L]
 
 # =========================
 # 6. تشغيل الصفحات بدون .html
